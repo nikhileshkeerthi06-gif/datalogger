@@ -16,3 +16,4 @@ Quick start (Windows PowerShell, inside this folder)
     copy .env.example .env
     pytest
     uvicorn api:app --reload        # then open http://127.0.0.1:8000/docs
+
